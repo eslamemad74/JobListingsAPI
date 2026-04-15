@@ -8,5 +8,7 @@ namespace JobListingsAPI.Data
         public AppDbContext(DbContextOptions<AppDbContext> options) : base(options) { }
 
         public DbSet<JobListing> JobListings { get; set; }
+
+       
     }
 }
